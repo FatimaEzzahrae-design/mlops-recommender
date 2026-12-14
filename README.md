@@ -118,3 +118,6 @@ L'expérience enregistrée est `recommender-baseline`.
 Le modèle baseline obtient un RMSE de **0.1965** sur les données de test, avec les notes normalisées entre 0 et 1.
 
 Le modèle et les métriques sont sauvegardés localement. Les données brutes, les données traitées et les modèles générés ne sont pas versionnés dans Git.
+
+
+                                                                                            AFRAS Fatima-Ezzahrae
