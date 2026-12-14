@@ -1,0 +1,36 @@
+
+# Data (géré par DVC)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Métadonnées et fichiers pointeurs DVC
+!*.dvc
+!data/**/.dvc
+!data/**/.gitignore
+
+# Fichiers temporaires DVC
+.dvc/tmp/
+
+# Modèles
+models/*.pkl
+models/*.onnx
+
+# Environnements
+.env
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MLflow tracking
+mlflow.db
+mlruns/
+
+# Generated reports
+reports/
